@@ -1,0 +1,7 @@
+{
+  "name": "AI Image Detector",
+  "description": "A sophisticated media analysis tool that utilizes advanced vision capabilities to detect SynthID watermarks and AI-generated content in images and videos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
